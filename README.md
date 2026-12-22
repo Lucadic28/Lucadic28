@@ -1,6 +1,6 @@
 # Luca Di Cristofano
 
-**Backend Engineer** · [LinkedIn](https://www.linkedin.com/in/tuo-profilo/)
+**Backend Engineer** · [LinkedIn](https://www.linkedin.com/in/luca-di-cristofano-5b4a80250/)
 
 I build backend systems with **Java**, **Spring Boot**, and **SQL**.
 
