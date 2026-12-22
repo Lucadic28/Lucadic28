@@ -1,157 +1,68 @@
-<!-- ================================================== -->
-<!-- HERO -->
-<!-- ================================================== -->
+\<div align="center">
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:10172B,50:172554,100:312E81&text=Luca%20Di%20Cristofano&fontColor=FFFFFF&fontSize=38&fontAlignY=39&desc=BACKEND%20SOFTWARE%20ENGINEER&descSize=15&descAlignY=62&descColor=A5B4FC" width="100%" />
+\<img src="[https://capsule-render.vercel.app/api?type=rect&height=145&section=header&color=0:111827,55:172554,100:3730A3&text=Luca%20Di%20Cristofano&fontSize=36&fontColor=FFFFFF&fontAlignY=43&desc=BACKEND%20SOFTWARE%20ENGINEER&descSize=13&descColor=C7D2FE&descAlignY=68](https://capsule-render.vercel.app/api?type=rect\&height=145\&section=header\&color=0:111827,55:172554,100:3730A3\&text=Luca%20Di%20Cristofano\&fontSize=36\&fontColor=FFFFFF\&fontAlignY=43\&desc=BACKEND%20SOFTWARE%20ENGINEER\&descSize=13\&descColor=C7D2FE\&descAlignY=68)" width="100%" />
 
 **Building reliable systems. Designing beyond the code.**
 
-<br/>
+\<br/>
 
-![Java](https://img.shields.io/badge/JAVA-303B56?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/SPRING_BOOT-303B56?style=flat-square&logo=springboot&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-303B56?style=flat-square&logo=postgresql&logoColor=white)
-![System Design](https://img.shields.io/badge/SYSTEM_DESIGN-233D69?style=flat-square)
-![FinTech](https://img.shields.io/badge/FINTECH-174D43?style=flat-square)
 
-</div>
 
-<br/>
 
-<!-- ================================================== -->
-<!-- ENGINEERING / DOMAIN CARDS -->
-<!-- ================================================== -->
+\
 
-<table>
-<tr>
-<td width="50%" bgcolor="#172440">
 
-### ◈ Engineering
+\</div>
 
-Backend architecture & scalable systems.
+\<br/>
 
-</td>
-<td width="50%" bgcolor="#172440">
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-### ◈ Domain
+**⌘ ENGINEERING**
 
-Financial technology & data-driven platforms.
+Backend architecture, scalable systems and software design.
 
-</td>
-</tr>
-</table>
+\</td>
+\<td width="50%" valign="top">
 
-<br/>
+**◇ DOMAIN**
 
-<!-- ================================================== -->
-<!-- ABOUT -->
-<!-- ================================================== -->
+Financial technology and data-driven platforms.
 
-<sub>01 / ABOUT</sub>
+\</td> \</tr> \</table>
 
-## Beyond writing code.
+### About
 
-Interested in the engineering principles behind reliable, maintainable and scalable software. Exploring how architecture, data and distributed components come together to build robust systems.
+I'm a **Backend Software Engineer** primarily focused on Java and Spring Boot.
 
-<br/>
+Interested in building reliable, maintainable software and understanding the architecture behind complex systems. I enjoy exploring how technology, data and engineering decisions come together to solve real-world problems.
 
 ---
 
-<br/>
+### Current direction
 
-<!-- ================================================== -->
-<!-- CURRENT DIRECTION -->
-<!-- ================================================== -->
-
-<sub>02 / CURRENT DIRECTION</sub>
-
-## What I'm building towards
-
-<table>
-<tr>
-<td width="42" align="center" valign="top">
-
-<img src="https://img.icons8.com/fluency-systems-regular/32/9BA9FF/layers.png" width="25"/>
-
-</td>
-<td valign="top">
-
-**System Architecture**
-
-Designing systems that scale and evolve.
-
-</td>
-</tr>
-<tr>
-<td align="center" valign="top">
-
-<img src="https://img.icons8.com/fluency-systems-regular/32/9BA9FF/network.png" width="25"/>
-
-</td>
-<td valign="top">
-
-**Distributed Systems**
-
-Communication, events and reliability.
-
-</td>
-</tr>
-<tr>
-<td align="center" valign="top">
-
-<img src="https://img.icons8.com/fluency-systems-regular/32/9BA9FF/combo-chart.png" width="25"/>
-
-</td>
-<td valign="top">
-
-**Financial Technology**
-
-Engineering software for financial ecosystems.
-
-</td>
-</tr>
-</table>
-
-<br/>
+- **System Architecture** — Designing systems that scale and evolve.
+- **Distributed Systems** — Communication, events and reliability.
+- **Financial Technology** — Engineering software for financial ecosystems.
 
 ---
 
-<br/>
+### Projects & Experiments
 
-<!-- ================================================== -->
-<!-- SELECTED WORK -->
-<!-- ================================================== -->
+A growing collection of personal projects and practical engineering explorations.
 
-<sub>03 / SELECTED WORK</sub>
+[**↗ Explore my repositories**](https://github.com/Lucadic28?tab=repositories)
 
-## Projects & Experiments
+\<br/>
 
-A growing collection of practical projects, engineering explorations and architectural experiments.
+\<div align="center">
 
-<br/>
+\<sub>LEARN · BUILD · ENGINEER · REPEAT\</sub>
 
-<a href="https://github.com/Lucadic28?tab=repositories">
-<strong>⚑ &nbsp; Explore my repositories</strong>
-</a>
+\<br/>
 
-<br/><br/>
+\<sub>Always exploring better ways to design and build software.\</sub>
 
----
-
-<!-- ================================================== -->
-<!-- FOOTER -->
-<!-- ================================================== -->
-
-<div align="center">
-
-<br/>
-
-**LEARN · BUILD · ENGINEER · REPEAT**
-
-<sub>Luca Di Cristofano © 2026</sub>
-
-<br/><br/>
-
-</div>
+\</div>
