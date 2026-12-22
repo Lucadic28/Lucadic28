@@ -1,6 +1,6 @@
 # Luca Di Cristofano
 
-**Backend Engineer** · [LinkedIn](https://www.linkedin.com/in/luca-di-cristofano-5b4a80250/)
+**Backend Engineer** · [LinkedIn](https://www.linkedin.com/in/tuo-profilo/)
 
 I work primarily with **Java**, **Spring Boot**, and **SQL**.
 
@@ -13,9 +13,22 @@ I want to specialize in **FinTech, banking, and financial software**—where the
 
 ## Direction
 
-My goal is to grow into **distributed systems and backend system design** for banking and financial platforms—deepening my skills in sync/async boundaries, event-driven flows, caching, observability, testing, and production delivery with Docker and Kubernetes.
+My goal is to grow into **distributed systems and backend system design** for banking and financial platforms—deepening my skills in sync/async boundaries, event-driven flows, caching, observability, testing, and production delivery.
 
-My core foundation is **Java / Spring Boot / SQL**, and I plan to expand into **TypeScript / NestJS** for modern services. Longer term, I would like to explore **C++** for lower-level financial and investment systems.
+**Core foundation**  
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="32" height="32" alt="Java" />&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" width="32" height="32" alt="Spring Boot" />&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="32" height="32" alt="PostgreSQL" />
+
+**Platform & delivery**  
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" width="32" height="32" alt="Redis" />&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="32" height="32" alt="Docker" />&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg" width="32" height="32" alt="Kubernetes" />
+
+**Expanding into**  
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="32" height="32" alt="TypeScript" />&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original.svg" width="32" height="32" alt="NestJS" />&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="32" height="32" alt="C++" />
 
 ---
 
