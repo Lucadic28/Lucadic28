@@ -1,53 +1,157 @@
+<!-- ================================================== -->
+<!-- HERO -->
+<!-- ================================================== -->
+
 <div align="center">
 
-# Luca Di Cristofano
-### Backend & Distributed Systems Engineer · FinTech & Financial Platforms
+<img src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:10172B,50:172554,100:312E81&text=Luca%20Di%20Cristofano&fontColor=FFFFFF&fontSize=38&fontAlignY=39&desc=BACKEND%20SOFTWARE%20ENGINEER&descSize=15&descAlignY=62&descColor=A5B4FC" width="100%" />
 
-**Java · Spring Boot · SQL** core · **TypeScript · NestJS** · **C++** *(systems & low-level R&D)*  
-Designing auditable APIs, event-driven workflows, resilient caching, and production-ready delivery.
+**Building reliable systems. Designing beyond the code.**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Lucadic28-111827?style=flat-square&logo=github)](https://github.com/Lucadic28)
-<!-- Aggiungi qui LinkedIn / Portfolio / Email quando pronti -->
+<br/>
+
+![Java](https://img.shields.io/badge/JAVA-303B56?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/SPRING_BOOT-303B56?style=flat-square&logo=springboot&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-303B56?style=flat-square&logo=postgresql&logoColor=white)
+![System Design](https://img.shields.io/badge/SYSTEM_DESIGN-233D69?style=flat-square)
+![FinTech](https://img.shields.io/badge/FINTECH-174D43?style=flat-square)
 
 </div>
 
+<br/>
+
+<!-- ================================================== -->
+<!-- ENGINEERING / DOMAIN CARDS -->
+<!-- ================================================== -->
+
+<table>
+<tr>
+<td width="50%" bgcolor="#172440">
+
+### ◈ Engineering
+
+Backend architecture & scalable systems.
+
+</td>
+<td width="50%" bgcolor="#172440">
+
+### ◈ Domain
+
+Financial technology & data-driven platforms.
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- ================================================== -->
+<!-- ABOUT -->
+<!-- ================================================== -->
+
+<sub>01 / ABOUT</sub>
+
+## Beyond writing code.
+
+Interested in the engineering principles behind reliable, maintainable and scalable software. Exploring how architecture, data and distributed components come together to build robust systems.
+
+<br/>
+
 ---
 
-## Positioning & Engineering Focus
+<br/>
 
-I build backend systems where **correctness, traceability, and operability** matter more than vanity features:
+<!-- ================================================== -->
+<!-- CURRENT DIRECTION -->
+<!-- ================================================== -->
 
-- **Core Stack:** Java, Spring Boot, relational SQL modeling, transactional boundaries, DTO/schema contracts.
-- **Modern Services:** TypeScript & NestJS for modular APIs, BFFs, or event consumers.
-- **System Design & Reliability:** Sync/async boundaries, outbox/event-driven queues, Redis caching strategies, idempotency, structured observability (logs, metrics, tracing), automated testing.
-- **Delivery & Runtime:** Docker, Kubernetes manifests, CI/CD pipelines, environment parity.
-- **Low-Level Track (R&D):** C++ explorations for deterministic computation, memory behavior, and quantitative/pricing components.
+<sub>02 / CURRENT DIRECTION</sub>
 
-> **Scope note:** Repositories in this profile reflect progressive architecture tracks—from foundational banking primitives to multi-service investment reporting. Status tags indicate maturity (`Planned`, `In Progress`, `Shipped`).
+## What I'm building towards
+
+<table>
+<tr>
+<td width="42" align="center" valign="top">
+
+<img src="https://img.icons8.com/fluency-systems-regular/32/9BA9FF/layers.png" width="25"/>
+
+</td>
+<td valign="top">
+
+**System Architecture**
+
+Designing systems that scale and evolve.
+
+</td>
+</tr>
+<tr>
+<td align="center" valign="top">
+
+<img src="https://img.icons8.com/fluency-systems-regular/32/9BA9FF/network.png" width="25"/>
+
+</td>
+<td valign="top">
+
+**Distributed Systems**
+
+Communication, events and reliability.
+
+</td>
+</tr>
+<tr>
+<td align="center" valign="top">
+
+<img src="https://img.icons8.com/fluency-systems-regular/32/9BA9FF/combo-chart.png" width="25"/>
+
+</td>
+<td valign="top">
+
+**Financial Technology**
+
+Engineering software for financial ecosystems.
+
+</td>
+</tr>
+</table>
+
+<br/>
 
 ---
 
-## Planned Portfolio Roadmap (Cover Index)
+<br/>
 
-| Track | Target Domain | Primary Stack | Architecture Focus | Status |
-| :--- | :--- | :--- | :--- | :--- |
-| **01 · Core Ledger** | Accounts, transfers, invoicing & reconciliation | Java, Spring Boot, PostgreSQL, Redis | Double-entry ledger, idempotency keys, pessimistic/optimistic locking, Testcontainers | `Planned` |
-| **02 · Event Rail** | Async payments, notifications & settlement | Spring Boot / NestJS, Broker, Outbox | Transactional outbox, retries & DLQ, correlation IDs, consumer lag monitoring | `Planned` |
-| **03 · Portfolio & Risk** | Position tracking, P&L snapshots, strategy reports | Java / TypeScript, SQL, Redis | Read models, time-bucketed aggregations, cache invalidation, OpenTelemetry | `Planned` |
-| **04 · Compute Lab** | Pricing/simulation kernels & benchmark notes | C++ | Memory layout, determinism, profiling, clear boundary vs. JVM services | `Planned` |
+<!-- ================================================== -->
+<!-- SELECTED WORK -->
+<!-- ================================================== -->
+
+<sub>03 / SELECTED WORK</sub>
+
+## Projects & Experiments
+
+A growing collection of practical projects, engineering explorations and architectural experiments.
+
+<br/>
+
+<a href="https://github.com/Lucadic28?tab=repositories">
+<strong>⚑ &nbsp; Explore my repositories</strong>
+</a>
+
+<br/><br/>
 
 ---
 
-## How I Structure Every Repository
+<!-- ================================================== -->
+<!-- FOOTER -->
+<!-- ================================================== -->
 
-- **Architecture Decision Records (ADRs):** Trade-offs, consistency guarantees, and why a pattern was chosen.
-- **Failure Modes:** What happens on duplicate webhooks, partial outages, stale caches, or schema drift.
-- **Reproducible Run:** `docker compose` / manifests, seed/migration scripts, and automated test commands.
-- **Observability Hook:** Health checks, structured logs, metrics/trace setup where applicable.
+<div align="center">
 
----
+<br/>
 
-## Current Activity & Notes
+**LEARN · BUILD · ENGINEER · REPEAT**
 
-- Building this profile incrementally as the index for upcoming personal repositories.
-- Open to conversations around **Backend Engineer**, **Java/Spring Boot**, and **FinTech platform** roles.
+<sub>Luca Di Cristofano © 2026</sub>
+
+<br/><br/>
+
+</div>
