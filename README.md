@@ -1,72 +1,22 @@
-<div align="center">
+# Luca Di Cristofano
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=145&section=header&color=0:111827,55:172554,100:3730A3&text=Luca%20Di%20Cristofano&fontSize=36&fontColor=FFFFFF&fontAlignY=43&desc=BACKEND%20SOFTWARE%20ENGINEER&descSize=13&descColor=C7D2FE&descAlignY=68" width="100%" />
+**Backend Engineer** · [LinkedIn](https://www.linkedin.com/in/tuo-profilo/)
 
-**Building reliable systems. Designing beyond the code.**
+I build backend systems with **Java**, **Spring Boot**, and **SQL**.
 
-<br/>
+**When a payment is retried after a timeout, how do we make sure it is charged only once?**  
+I like following a request from the API boundary, through events, queues, and caching, down to the database lock that keeps data consistent.
 
-![Java](https://img.shields.io/badge/Java-27344D?style=flat-square&logo=openjdk&logoColor=ED8B00)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-27344D?style=flat-square&logo=springboot&logoColor=6DB33F)
-![SQL](https://img.shields.io/badge/SQL-27344D?style=flat-square&logo=postgresql&logoColor=4169E1)
-![System Design](https://img.shields.io/badge/System_Design-263B65?style=flat-square)
-![FinTech](https://img.shields.io/badge/FinTech-174D43?style=flat-square)
+## Focus
 
-</div>
+In financial software, the hardest bugs rarely happen on the happy path—they happen during timeouts, duplicate deliveries, and partial failures. This profile is where I build and document systems around correctness, traceability, and predictable behavior under failure.
 
-<br/>
+## Direction
 
-<table>
-<tr>
-<td width="50%" valign="top">
+I am focusing on **backend architecture and system design** for FinTech, banking workflows, and financial platforms—working with sync/async boundaries, event-driven flows, caching, observability, testing, and production delivery with Docker and Kubernetes.
 
-**⌘ ENGINEERING**
-
-Backend architecture, scalable systems and software design.
-
-</td>
-<td width="50%" valign="top">
-
-**◇ DOMAIN**
-
-Financial technology and data-driven platforms.
-
-</td>
-</tr>
-</table>
-
-### 01 / ABOUT
-
-## Beyond writing code.
-
-I'm a **Backend Software Engineer** primarily focused on Java and Spring Boot.
-
-Interested in building reliable, maintainable software and understanding the architecture behind complex systems.
+My core stack is **Java / Spring Boot / SQL**, alongside **TypeScript / NestJS** for modern services. Longer term, I want to explore **C++** for lower-level financial and investment systems.
 
 ---
 
-### 02 / CURRENT DIRECTION
-
-- **System Architecture** — Designing systems that scale and evolve.
-- **Distributed Systems** — Communication, events and reliability.
-- **Financial Technology** — Engineering software for financial ecosystems.
-
----
-
-### 03 / SELECTED WORK
-
-## Projects & Experiments
-
-A growing collection of personal projects, engineering explorations and architectural experiments.
-
-[↗ Explore my repositories](https://github.com/Lucadic28?tab=repositories)
-
-<br/>
-
-<div align="center">
-
-**LEARN · BUILD · ENGINEER · REPEAT**
-
-<sub>Always exploring better ways to design and build software.</sub>
-
-</div>
+<sub>For permissions and restrictions, see each repository's license.</sub>
